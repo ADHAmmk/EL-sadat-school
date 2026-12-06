@@ -1,0 +1,27 @@
+{
+  "name": "مدرسة السادات الثانوية بنين",
+  "short_name": "مدرسة السادات",
+  "description": "التطبيق الرسمي لموقع مدرسة السادات الثانوية بنين",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "dir": "rtl",
+  "lang": "ar",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "icons": [
+    {
+      "src": "/مدرسه السادات.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/مدريه.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
