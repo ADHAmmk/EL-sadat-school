@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "app.vercel.el_sadat_school.twa",
+        "sha256_cert_fingerprints": ["F0:E7:85:DD:61:11:33:89:C7:19:7B:9A:2A:DF:FA:12:06:4C:AC:5E:0C:62:40:1F:B5:FD:6A:AF:9A:53:9E:67"]
+      }
+    }]
